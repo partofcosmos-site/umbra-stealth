@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="privilege_entries">
+        <item>Automatic (Shizuku → root)</item>
+        <item>Shizuku only</item>
+        <item>Root (su) only</item>
+    </string-array>
+    <string-array name="privilege_values" translatable="false">
+        <item>auto</item>
+        <item>shizuku</item>
+        <item>root</item>
+    </string-array>
+
+    <string-array name="method_entries">
+        <item>Automatic</item>
+        <item>SurfaceControl (scrcpy method)</item>
+        <item>DisplayManager (Android 15+)</item>
+    </string-array>
+    <string-array name="method_values" translatable="false">
+        <item>auto</item>
+        <item>surface</item>
+        <item>dm</item>
+    </string-array>
+
+    <string-array name="stealth_profile_entries">
+        <item>Dead Phone (v8.1 Kernel Grab — zero flash, zero throttle, instant resume)</item>
+        <item>Ghost Run (Infinite Foreground / AFK — 0% app pause/drop)</item>
+    </string-array>
+    <string-array name="stealth_profile_values">
+        <item>dead</item>
+        <item>ghost</item>
+    </string-array>
+
+    <string-array name="stealth_pattern_entries">
+        <item>Vol+ → Vol- → Vol+ → Vol- (4 alternating, zero Power)</item>
+        <item>Vol+ → Vol+ → Vol- → Vol- (2 up, 2 down)</item>
+        <item>Vol+ → Vol- → Vol- → Vol+ (sandwich)</item>
+        <item>Vol+ → Vol- → Vol+ → Vol- → Vol+ (5-tap extra accident-proof)</item>
+    </string-array>
+    <string-array name="stealth_pattern_values">
+        <item>+-+-</item>
+        <item>++--</item>
+        <item>+--+</item>
+        <item>+-+-+</item>
+    </string-array>
+</resources>

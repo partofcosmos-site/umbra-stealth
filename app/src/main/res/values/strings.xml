@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Umbra</string>
+    <string name="tagline">The screen goes dark. The phone keeps running.</string>
+    <string name="tile_label">Screen off</string>
+    <string name="tile_sub_active">On · screen is dark</string>
+    <string name="tile_sub_inactive">Tap to go dark</string>
+
+    <string name="shortcut_off_short">Screen off</string>
+    <string name="shortcut_off_long">Turn the display panel off</string>
+
+    <!-- Notification -->
+    <string name="channel_name">Screen status</string>
+    <string name="channel_desc">Persistent notification shown while the screen is dark</string>
+    <string name="notif_title_active">Screen is dark</string>
+    <string name="notif_title_preparing">Turning the screen off…</string>
+    <string name="notif_text_preparing">Starting the privileged helper</string>
+    <string name="notif_action_on">Turn screen on</string>
+
+    <string name="exit_short_volume">Vol+ and Vol− together</string>
+    <string name="exit_short_power">Power button</string>
+    <string name="exit_short_double_tap">Double tap</string>
+    <string name="exit_short_shake">Shake</string>
+    <string name="exit_short_timer">After %d min</string>
+    <string name="exit_short_tile">QS tile</string>
+
+    <string name="working">Privileged helper is working…</string>
+    <string name="privileged_failed">Failed: %s</string>
+    <string name="grant_done">Permissions granted (%s)</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="diag_title">Diagnostics</string>
+    <string name="diag_copy">Copy</string>
+
+    <!-- Hero card -->
+    <string name="hero_title_ready">Turn screen off</string>
+    <string name="hero_sub_ready">Tap and the screen goes dark; the previous app keeps running.</string>
+    <string name="hero_title_blocked">Permission needed first</string>
+    <string name="hero_sub_blocked">The screen can\'t be turned off without Shizuku permission. Tap to ask for it.</string>
+    <string name="hero_title_busy">Getting ready…</string>
+    <string name="hero_sub_busy">Starting the privileged helper</string>
+    <string name="hero_title_active">Screen is dark</string>
+    <string name="hero_sub_active">Tap to turn the screen back on</string>
+    <string name="dur_sec">%d s</string>
+    <string name="dur_min">%d min</string>
+    <string name="dur_hour">%1$d h %2$d min</string>
+
+    <!-- Privilege card -->
+    <string name="priv_grant_btn">Grant</string>
+    <string name="status_shizuku_ready">Shizuku is ready</string>
+    <string name="status_shizuku_ready_sub">Running as %1$s · %2$s · tap for diagnostics</string>
+    <string name="status_shizuku_no_perm">Shizuku permission needed</string>
+    <string name="status_shizuku_no_perm_sub">Shizuku is running but hasn\'t authorized this app</string>
+    <string name="status_shizuku_old">Shizuku is too old</string>
+    <string name="status_shizuku_old_sub">v11 or newer is required</string>
+    <string name="status_shizuku_off">Shizuku isn\'t running</string>
+    <string name="status_shizuku_off_auto">Root (su) will be tried · tap for diagnostics</string>
+    <string name="status_shizuku_off_strict">Start Shizuku or change the privilege source</string>
+    <string name="status_root_mode">Root (su) will be used</string>
+    <string name="status_root_mode_sub">Your root manager may ask on first use · tap for diagnostics</string>
+
+    <!-- Sections -->
+    <string name="cat_exits">Turning the screen back on</string>
+    <string name="cat_behavior">Behavior</string>
+    <string name="cat_setup">Setup and diagnostics</string>
+    <string name="cat_advanced">Advanced</string>
+    <string name="expanded">expanded</string>
+    <string name="collapsed">collapsed</string>
+    <string name="advanced_summary">Privilege: %1$s · Method: %2$s · External: %3$s</string>
+    <string name="on_short">on</string>
+    <string name="off_short">off</string>
+
+    <string name="pref_exit_volume">Vol+ and Vol− together</string>
+    <string name="pref_exit_volume_sum">Press both volume keys at once</string>
+    <string name="pref_exit_power">Single power press turns it on</string>
+    <string name="pref_exit_power_on">The phone locks and is woken right away</string>
+    <string name="pref_exit_power_off">The phone locks normally; press again to unlock</string>
+    <string name="pref_exit_double_tap">Double tap</string>
+    <string name="pref_exit_double_tap_on">Pocket guard: touches don\'t reach the app underneath</string>
+    <string name="pref_exit_double_tap_off">Touches pass through to the app underneath</string>
+    <string name="pref_exit_shake">Shake</string>
+    <string name="pref_exit_shake_sum">3 firm shakes within 1.5 s</string>
+    <string name="pref_exit_timer">Auto turn-on</string>
+    <string name="pref_exit_timer_sum">The screen comes back on by itself after the chosen time</string>
+    <string name="timer_off">Off</string>
+    <string name="timer_min">%d min</string>
+    <string name="timer_hour">%d h</string>
+
+    <string name="pref_keep_awake">Keep the phone awake</string>
+    <string name="pref_keep_awake_on">No screen timeout; apps keep running at full speed. The phone doesn\'t lock by itself while dark (see “Lock when the screen comes back”)</string>
+    <string name="pref_keep_awake_off">The phone sleeps on timeout and the session ends</string>
+    <string name="pref_lock_on_restore">Lock when the screen comes back</string>
+    <string name="pref_lock_on_restore_on">If the phone has a screen lock, double tap, volume keys, shake and the timer bring back the lock screen, not the unlocked phone</string>
+    <string name="pref_lock_on_restore_off">Double tap, volume keys, shake and the timer return to the phone as you left it, unlocked</string>
+    <string name="pref_hold">Keep the screen dark</string>
+    <string name="pref_hold_sum">If the system turns the panel back on, it\'s turned off again within 3 s</string>
+    <string name="pref_collapse">Close the notification shade first</string>
+    <string name="pref_collapse_sum">Quick settings are hidden when started from the tile</string>
+    <string name="pref_privilege">Privilege source</string>
+    <string name="pref_method">Power-off method</string>
+
+    <string name="pref_add_tile">Add Quick Settings tiles</string>
+    <string name="pref_add_tile_sum">Screen off, touch lock and stay awake, one tap each</string>
+    <string name="pref_grant">Grant required permissions</string>
+    <string name="pref_grant_sum">Notifications, overlay, battery exemption and system settings (screen timeout), in one tap via Shizuku/root</string>
+    <string name="pref_diag">Diagnostics</string>
+    <string name="pref_diag_sum">Shows which power-off paths and key devices work</string>
+
+    <string name="pref_external">Commands from other apps</string>
+    <string name="pref_external_on">Any app (Tasker and others) can turn the screen off, start touch lock or keep the screen on. Disable to accept only “on” and “stop”.</string>
+    <string name="pref_external_off">Only “on” and “stop” (ON, STOP) are accepted; shortcuts and the tiles are unaffected. Turn on to use Tasker or other automation.</string>
+    <string name="automation_hint">Tasker → Send Intent → Target: Activity\nPackage io.github.akane599.umbra · Class …ActionActivity\n(The broadcast receiver works too: …CommandReceiver)\nSTOP ends any session; ON also recovers a stuck panel.</string>
+    <string name="copy_action">Copy %s action</string>
+
+    <!-- Hero card: ways back -->
+    <string name="exits_lead">To turn it back on</string>
+    <string name="recovery_short">If nothing else works, press power twice: lock, then unlock. This always works.</string>
+    <string name="last_session">Last session %1$s · ended by %2$s · %3$s</string>
+    <string name="ago_now">just now</string>
+    <string name="ago_min">%d min ago</string>
+    <string name="ago_hour">%d h ago</string>
+    <string name="ago_day">%d d ago</string>
+    <string name="no_exits_warning">No quick way back is enabled. Once the screen is dark, only the QS tile or pressing power twice will bring it back.</string>
+
+    <!-- Last error -->
+    <string name="error_dismiss">Dismiss warning</string>
+    <string name="error_toast">Couldn\'t turn the screen off: %s</string>
+    <string name="err_shizuku_perm_title">No Shizuku permission</string>
+    <string name="err_shizuku_perm_body">The last attempt failed. Allow Umbra in Shizuku, then try again.</string>
+    <string name="err_shizuku_off_title">Shizuku isn\'t running</string>
+    <string name="err_shizuku_off_body">The privileged helper couldn\'t start last time. Open Shizuku and start the service.</string>
+    <string name="err_root_title">Root access denied</string>
+    <string name="err_root_body">The root manager refused the request or su wasn\'t found. Allow Umbra in your root manager.</string>
+    <string name="err_generic_title">Couldn\'t turn the screen off</string>
+    <string name="err_generic_body">No power-off path worked on this device. Diagnostics shows which one is missing.</string>
+    <string name="err_action_grant">Grant</string>
+    <string name="err_action_open_shizuku">Open Shizuku</string>
+    <string name="err_action_diag">Open diagnostics</string>
+    <string name="diag_last_error">Last error (%1$s):\n%2$s\n\n</string>
+
+    <!-- How the last session ended -->
+    <string name="reason_volume">volume keys</string>
+    <string name="reason_power">power button</string>
+    <string name="reason_double_tap">double tap</string>
+    <string name="reason_shake">shake</string>
+    <string name="reason_timer">timer</string>
+    <string name="reason_tile">QS tile</string>
+    <string name="reason_notification">notification</string>
+    <string name="reason_automation">automation</string>
+    <string name="reason_shortcut">shortcut</string>
+    <string name="reason_app">the app</string>
+    <string name="reason_screen_off">screen lock</string>
+    <string name="reason_server_died">helper exit</string>
+
+    <!-- Touch lock and stay awake -->
+    <string name="cat_screen_on">Screen stays on</string>
+    <string name="mode_lock_title">Touch lock</string>
+    <string name="mode_lock_sum">The display stays on and ignores touches. Hold the lock to undo.</string>
+    <string name="mode_lock_sum_needs_overlay">Needs “Display over other apps” first · tap to allow</string>
+    <string name="mode_lock_btn">Lock</string>
+    <string name="mode_awake_title">Stay awake</string>
+    <string name="mode_awake_sum_off">No screen timeout until you stop it or press power</string>
+    <string name="mode_awake_sum_on">On · the screen won\'t time out</string>
+    <string name="mode_awake_sum_needs_settings">Needs “Modify system settings” first · tap to allow</string>
+
+    <string name="cat_lock">Touch lock</string>
+    <string name="pref_lock_dim">Dim the screen</string>
+    <string name="pref_lock_dim_sum">What\'s underneath stays visible, only darker</string>
+    <string name="dim_off">Off</string>
+    <string name="dim_light">Soft</string>
+    <string name="dim_medium">Dim</string>
+    <string name="dim_deep">Dark</string>
+    <string name="pref_lock_badge">Show the lock</string>
+    <string name="pref_lock_badge_on">A faint lock stays near the bottom edge</string>
+    <string name="pref_lock_badge_off">The lock appears only when you touch the screen</string>
+    <string name="pref_lock_full">Block system gestures too</string>
+    <string name="pref_lock_full_on">The notification shade, pop-up notifications and home, back and recents are blocked too. Hold the lock still unlocks. Needs Shizuku or root.</string>
+    <string name="pref_lock_full_off">Swipe-home, back and the notification shade still work</string>
+
+    <string name="lock_hint_hold">Hold the lock to unlock</string>
+    <string name="lock_a11y_unlock">Unlock</string>
+    <string name="lock_full_unavailable">System gestures stay active: blocking them needs Shizuku or root</string>
+    <string name="lock_exit_hold">Hold the lock</string>
+    <string name="lock_notif_title">Touch lock is on</string>
+    <string name="lock_notif_title_full">Touch lock is on · system gestures blocked</string>
+    <string name="lock_notif_preparing">Locking…</string>
+    <string name="lock_notif_action">Unlock</string>
+    <string name="awake_notif_title">Staying awake</string>
+    <string name="awake_notif_text">The screen won\'t time out. Press power or stop it here.</string>
+    <string name="awake_notif_action">Stop</string>
+    <string name="lock_tile_label">Touch lock</string>
+    <string name="lock_tile_sub_active">On</string>
+    <string name="lock_tile_sub_inactive">Display stays on</string>
+    <string name="awake_tile_label">Stay awake</string>
+    <string name="awake_tile_sub_active">On · no timeout</string>
+    <string name="awake_tile_sub_inactive">Off</string>
+    <string name="shortcut_lock_short">Touch lock</string>
+    <string name="shortcut_lock_long">Lock touch, keep the display on</string>
+    <string name="shortcut_awake_short">Stay awake</string>
+    <string name="shortcut_awake_long">Keep the screen on</string>
+    <string name="add_tile_title">Add a tile</string>
+    <string name="err_overlay_title">Touch lock needs overlay access</string>
+    <string name="err_overlay_body">Allow “Display over other apps” for Umbra, then try again.</string>
+    <string name="err_action_overlay">Allow</string>
+    <string name="reason_switch">switching modes</string>
+
+        <!-- One UI 9 Stealth Mode & Background Armor -->
+    <string name="pref_stealth_mode">Stealth mode (Simulated power-off)</string>
+    <string name="pref_stealth_mode_on">Suppresses AOD, wake gestures, edge lighting and charging glow, blocks touches/system UI, holds CPU wake lock, and auto-re-blanks on power key or USB plug. Exit with Vol+ ? Vol- ? Vol+ ? Vol- (4 alternating taps; zero Power button, zero Emergency SOS/screenshot).</string>
+    <string name="pref_stealth_mode_off">Standard screen-off behavior (power key and double tap work as configured)</string>
+    <string name="pref_stealth_silence">Silence alerts in stealth mode</string>
+    <string name="pref_stealth_silence_on">Enables Total Silence Do Not Disturb while stealth mode is active and restores it on exit</string>
+    <string name="pref_stealth_silence_off">Leaves Do Not Disturb and ringer unchanged during stealth mode</string>
+    <string name="pref_touch_deadzone">Touch dead-zone shield</string>
+    <string name="pref_touch_deadzone_on">Swallows accidental touches on the dark screen even when double-tap exit is off</string>
+    <string name="pref_touch_deadzone_off">Touches reach apps underneath if double-tap exit is off</string>
+    <string name="pref_oneui_armor">One UI 9 background armor</string>
+    <string name="pref_oneui_armor_sum">Exempts Umbra, Shizuku and Termux from battery killing and disables phantom process limits</string>
+    <string name="armor_done">One UI 9 armor applied (%s)</string>
+
+        <string name="stealth_tile_label">Stealth off</string>
+    <string name="stealth_tile_sub_active">Stealth ? Vol+ Vol- Vol+ Vol-</string>
+    <string name="stealth_tile_sub_inactive">Simulated power-off</string>
+
+    <string name="version_fmt">Version %s</string>
+    <string name="tile_sub_shizuku_off">Shizuku off</string>
+    <string name="pref_stealth_profile">Stealth profile</string>
+    <string name="pref_stealth_profile_dead">Dead Phone (v8.0 Kernel Grab — zero flash, zero throttle, instant resume)</string>
+    <string name="pref_stealth_profile_ghost">Ghost Run (AFK / Agent — keeps foreground apps &amp; ADB active)</string>
+    <string name="pref_stealth_block_sos">Disable Emergency SOS during Stealth</string>
+    <string name="pref_stealth_block_sos_on">Automatically turns OFF 5× Power Emergency SOS ONLY while Stealth Mode is active and restores it immediately on exit</string>
+    <string name="pref_stealth_block_sos_off">Leaves Samsung Emergency SOS untouched (recommended for safety)</string>
+    <string name="pref_stealth_radio_blackout">Switched-off caller illusion (Cell blackout)</string>
+    <string name="pref_stealth_radio_blackout_on">Drops ONLY cellular radio during Stealth so callers hear “switched off” while Wi-Fi &amp; apps stay 100% alive (restores on exit)</string>
+    <string name="pref_stealth_radio_blackout_off">Keeps cellular network connected during Stealth (calls silenced by DND)</string>
+    <string name="pref_stealth_sensor_kill">Block Camera &amp; Mic during Stealth</string>
+    <string name="pref_stealth_sensor_kill_on">Engages Android Camera &amp; Mic privacy kill during Stealth and guarantees full restore on exit, crash, or reboot</string>
+    <string name="pref_stealth_sensor_kill_off">Leaves Camera &amp; Mic hardware access untouched during Stealth (recommended default)</string>
+    <string name="pref_stealth_pattern">Stealth exit sequence</string>
+    <string name="stealth_recover_channel">Stealth recovery</string>
+    <string name="stealth_recover_title">Restore Stealth Settings</string>
+    <string name="stealth_recover_text">Tap to restore One UI audio, AOD, and wake settings after reboot.</string>
+    <string name="pref_stealth_audit">Run Stealth Leak Check (48+2 keys)</string>
+    <string name="pref_stealth_audit_sum">Live One UI 9 hardware audit of all 48 stealth keys, power state, and backup</string>
+    <string name="stealth_audit_done">Stealth audit: %1$s</string>
+</resources>
