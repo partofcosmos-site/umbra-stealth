@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partofcosmos-site/umbra-stealth/main/.github/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/partofcosmos-site/umbra-stealth/main/.github/banner-light.svg">
+  <img alt="umbra-stealth: Hardware AMOLED panel-off tool via Shizuku while apps keep running." src="https://raw.githubusercontent.com/partofcosmos-site/umbra-stealth/main/.github/banner-light.svg" width="100%">
+</picture>
+
 # Umbra Stealth Edition (v8.2.0)
 
 Umbra Stealth Edition turns off your Android AMOLED panel at the hardware level while keeping your phone awake and running in the background. It is built on top of [akane599/umbra](https://github.com/akane599/umbra) and extended for Android 14 through Android 17 (including Samsung One UI 9) without needing root access.
