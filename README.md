@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partofcosmos-site/umbra-stealth/main/.github/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/partofcosmos-site/umbra-stealth/main/.github/banner-light.svg">
-  <img alt="umbra-stealth: Hardware AMOLED panel-off tool via Shizuku while apps keep running." src="https://raw.githubusercontent.com/partofcosmos-site/umbra-stealth/main/.github/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partofcosmos-site/umbra-stealth/main/.github/banner-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/partofcosmos-site/umbra-stealth/main/.github/banner-light.svg?v=2">
+  <img alt="umbra-stealth: Hardware AMOLED panel-off tool via Shizuku while apps keep running." src="https://raw.githubusercontent.com/partofcosmos-site/umbra-stealth/main/.github/banner-light.svg?v=2" width="100%">
 </picture>
 
 # Umbra Stealth Edition (v8.2.0)
